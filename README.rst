@@ -1,3 +1,9 @@
+==============================
+This package is not maintained
+==============================
+
+This package is unmaintained and is likely to be archived. If you are using wiimatch please respond to https://github.com/spacetelescope/wiimatch/issues/30 or open a new issue.
+
 .. image:: https://dev.azure.com/spacetelescope/wiimatch/_apis/build/status/spacetelescope.wiimatch?branchName=master
   :target: https://dev.azure.com/spacetelescope/wiimatch/_build/latest?definitionId=13&branchName=master
   :alt: Azure Pipelines Status
